@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet the Astronaut | A Space Love Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="page-3">
+    <div id="app">
+        <canvas id="starfield"></canvas>
+
+        <header>
+            <button id="audio-toggle" class="glass-btn">
+                <span class="icon">🔇</span>
+            </button>
+        </header>
+
+        <main class="page-content">
+            <div class="character-intro">
+                <div class="astronaut-hero">
+                    <div id="astronaut-intro-wrapper" class="astronaut-float-p3">
+                        <img src="sarthak_heart.png" alt="Astronaut Sarthak" id="astronaut-hero-img">
+                        <div class="name-tag">Captain Sarthak</div>
+                        <div class="speech-bubble-p3 hidden" id="speech-bubble-p3">Ready for the mission?</div>
+                        <div class="heart-trail" id="heart-trail"></div>
+                    </div>
+                </div>
+
+                <div class="intro-details">
+                    <h2 id="intro-title" class="hidden">Meet the Astronaut 🚀</h2>
+                    <h1 id="intro-name" class="hidden">Sarthak</h1>
+
+                    <div class="description-lines">
+                        <p class="desc-line hidden">Explorer of hearts</p>
+                        <p class="desc-line hidden">Collector of smiles</p>
+                        <p class="desc-line hidden">Lost in space…</p>
+                        <p class="desc-line hidden">Found in love</p>
+                    </div>
+
+                    <button id="start-adventure" class="cta-btn hidden">
+                        🚀 Let’s Continue
+                    </button>
+                </div>
+            </div>
+
+            <div class="decorative-rocket" id="decorative-rocket">🚀</div>
+        </main>
+    </div>
+
+    <script src="global-nav.js"></script>
+    <script src="script-p3.js"></script>
+</body>
+
+</html>

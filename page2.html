@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Journey | A Space Love Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="page-2">
+    <div id="app">
+        <canvas id="starfield"></canvas>
+
+        <header>
+            <button id="audio-toggle" class="glass-btn">
+                <span class="icon">🔇</span>
+            </button>
+        </header>
+
+        <div class="warp-overlay" id="warp-overlay"></div>
+
+        <main class="page-content">
+            <div class="split-layout">
+                <!-- Left: Astronaut -->
+                <div class="astronaut-side">
+                    <div id="astronaut-wrapper" class="astronaut-float-p2">
+                        <img src="sarthak_dab.png" alt="Astronaut Sarthak" id="astronaut">
+                        <div class="speech-bubble hidden" id="speech-bubble">Patience, astronaut 😉</div>
+                    </div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="engagement-side">
+                    <section class="countdown-section">
+                        <h2 id="countdown-title" class="hidden">Our Journey So Far</h2>
+
+                        <div class="timer-container">
+                            <div class="timer-card hidden" data-unit="days">
+                                <span class="number">00</span>
+                                <span class="label">Days</span>
+                            </div>
+                            <div class="timer-card hidden" data-unit="hours">
+                                <span class="number">00</span>
+                                <span class="label">Hours</span>
+                            </div>
+                            <div class="timer-card hidden" data-unit="minutes">
+                                <span class="number">00</span>
+                                <span class="label">Mins</span>
+                            </div>
+                            <div class="timer-card hidden" data-unit="seconds">
+                                <span class="number">00</span>
+                                <span class="label">Secs</span>
+                            </div>
+                        </div>
+
+                        <p id="supporting-text" class="hidden">That’s how long we’ve been choosing each other.</p>
+                    </section>
+
+                    <section class="calendar-section hidden" id="calendar-section">
+                        <div class="calendar-card">
+                            <div class="calendar-header">FEBRUARY</div>
+                            <div class="calendar-grid">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+                                <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+                                <span class="highlighted-day" id="valentine-day">
+                                    14
+                                    <div class="pulse-heart">❤</div>
+                                </span>
+                                <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+                                <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+                            </div>
+                        </div>
+                        <div class="calendar-footer">
+                            <strong>14th February 💘</strong>
+                            <p class="glow-text">A surprise is waiting for you...</p>
+                        </div>
+                    </section>
+
+                    <button id="continue-mission" class="cta-btn hidden">
+                        🚀 Continue the Mission
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="global-nav.js"></script>
+    <script src="script-p2.js"></script>
+</body>
+
+</html>

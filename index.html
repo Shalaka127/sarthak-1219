@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak | A Space Love Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <canvas id="starfield"></canvas>
+
+        <header>
+            <button id="audio-toggle" class="glass-btn">
+                <span class="icon">🔇</span>
+            </button>
+        </header>
+
+        <main>
+            <div class="content-wrapper">
+                <div class="astronaut-container">
+                    <div id="astronaut-wrapper" class="astronaut-float">
+                        <img src="sarthak_balloons.png" alt="Cute Astronaut Sarthak" id="astronaut">
+                        <div class="heart-pop" id="heart-pop">💖</div>
+                    </div>
+                </div>
+
+                <div class="text-sequence">
+                    <h1 id="main-title" class="hidden">I love you, Sarthak 💖</h1>
+
+                    <div id="poem" class="poem-container">
+                        <p class="poem-line hidden">Across the stars and endless blue,</p>
+                        <p class="poem-line hidden">Every universe leads me to you.</p>
+                        <p class="poem-line hidden">No gravity, no space apart,</p>
+                        <p class="poem-line hidden">You’re always home — my heart.</p>
+                    </div>
+
+                    <p id="subtitle" class="hidden">A space love story that began on 10 July 2024</p>
+                </div>
+
+                <button id="start-mission" class="cta-btn hidden">
+                    🚀 Start the Mission
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="global-nav.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

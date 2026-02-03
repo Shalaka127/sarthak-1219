@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? | The Grand Finale</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=Outfit:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        .page-7 body {
+            background: linear-gradient(135deg, #050a1f 0%, #1a0b35 100%);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            color: white;
+        }
+
+        .proposal-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            z-index: 10;
+        }
+
+        /* Combined Victory Image - THE ONLY IMAGE ON PAGE */
+        .victory-main-wrapper {
+            position: relative;
+            width: 320px;
+            max-width: 80%;
+            margin-bottom: 2rem;
+            z-index: 10;
+            filter: drop-shadow(0 0 30px rgba(255, 117, 160, 0.5));
+            animation: floatHero 6s ease-in-out infinite;
+        }
+
+        .victory-img {
+            width: 100%;
+            display: block;
+        }
+
+        .proposal-text {
+            font-family: var(--font-handwritten);
+            font-size: 3.5rem;
+            text-align: center;
+            margin: 1rem 0;
+            text-shadow: 0 0 15px rgba(255, 117, 160, 0.8);
+            z-index: 20;
+        }
+
+        .choice-btns {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+            z-index: 30;
+        }
+
+        .valentine-btn {
+            padding: 1.2rem 3.5rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        #yes-btn {
+            background: linear-gradient(135deg, #ff75a0, #ff4d4d);
+            color: white;
+            animation: heartPulse 1.5s infinite;
+        }
+
+        #yes-btn:hover {
+            transform: scale(1.15);
+            filter: brightness(1.1);
+        }
+
+        #no-btn {
+            background: #f0f0f0;
+            color: #333;
+            opacity: 0.8;
+        }
+
+        /* Success State */
+        .success-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(5, 10, 31, 0.95);
+            backdrop-filter: blur(15px);
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        .success-msg {
+            font-family: var(--font-handwritten);
+            font-size: 4rem;
+            color: white;
+            padding: 20px;
+            animation: popIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes popIn {
+            from {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        #final-hearts-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body class="page-7">
+    <canvas id="starfield-final" style="position:fixed; top:0; left:0; z-index:1;"></canvas>
+
+    <main class="proposal-container" id="main-content">
+        <!-- Main Victory Image Only -->
+        <div class="victory-main-wrapper" id="victory-couple">
+            <img src="victory_couple.png" alt="Sarthak and Shalaka Together" class="victory-img">
+        </div>
+
+        <h1 class="proposal-text" id="final-question">Will you be my Valentine? 💖</h1>
+
+        <div class="choice-btns">
+            <button id="yes-btn" class="valentine-btn">YES 💖</button>
+            <button id="no-btn" class="valentine-btn">NO</button>
+        </div>
+    </main>
+
+    <div class="success-overlay" id="success-screen">
+        <h1 class="success-msg">Congratulations.<br>You chose the right option for your life. ✨💖</h1>
+        <div id="final-hearts-container"></div>
+    </div>
+
+    <!-- Navigation scripts -->
+    <script src="global-nav.js"></script>
+    <script src="script-p7.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission Accomplished | Space Love Story</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&family=Outfit:wght@400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        .page-6 body {
+            background: radial-gradient(circle at center, #0a1435 0%, #050a1f 100%);
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .reward-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            z-index: 10;
+        }
+
+        .trophy-wrapper {
+            position: relative;
+            margin-bottom: 2rem;
+            animation: floatHero 4s ease-in-out infinite;
+        }
+
+        .trophy-heart {
+            font-size: 6rem;
+            filter: drop-shadow(0 0 30px #ffd700);
+        }
+
+        .reunion-scene {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .astronaut-p6 {
+            width: 160px;
+            position: relative;
+            transition: all 1s ease;
+        }
+
+        #sarthak-victory {
+            transform: translateX(-100px);
+            opacity: 0;
+            animation: slideInLeft 1.5s forwards 0.5s;
+        }
+
+        #shalaka-reunion {
+            transform: translateX(100px);
+            opacity: 0;
+            animation: slideInRight 1.5s forwards 0.5s;
+        }
+
+        @keyframes slideInLeft {
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInRight {
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .character-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .text-content-p6 {
+            z-index: 20;
+        }
+
+        .congrats-title {
+            font-family: var(--font-handwritten);
+            font-size: 3rem;
+            color: white;
+            opacity: 0;
+            animation: fadeIn 1s forwards 1.2s;
+            text-shadow: 0 0 20px rgba(255, 117, 160, 0.5);
+        }
+
+        .subtext-p6 {
+            font-size: 1.4rem;
+            color: var(--text-soft);
+            font-style: italic;
+            margin-top: 0.5rem;
+            opacity: 0;
+            animation: fadeIn 1s forwards 2s;
+        }
+
+        .celebration-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .btn-container {
+            margin-top: 2rem;
+            opacity: 0;
+            animation: fadeIn 1s forwards 3s;
+        }
+
+        .name-tag-p6 {
+            background: var(--accent-pink);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            white-space: nowrap;
+            box-shadow: 0 5px 15px rgba(255, 117, 160, 0.4);
+        }
+    </style>
+</head>
+
+<body class="page-6">
+    <canvas id="starfield-p6" style="position:fixed; top:0; left:0; z-index:1;"></canvas>
+    <div class="celebration-hearts" id="hearts-bg"></div>
+
+    <main class="reward-container">
+        <div class="trophy-wrapper">
+            <div class="trophy-heart">🏆</div>
+        </div>
+
+        <div class="reunion-scene">
+            <div id="sarthak-victory" class="character-card">
+                <img src="sarthak_flag.png" alt="Sarthak" class="astronaut-p6">
+                <div class="name-tag-p6">Captain Sarthak</div>
+            </div>
+            <div id="shalaka-reunion" class="character-card">
+                <img src="ballerina_shalaka.png" alt="Shalaka" class="astronaut-p6">
+                <div class="name-tag-p6" style="background: var(--accent-red);">Astronaut Shalaka</div>
+            </div>
+        </div>
+
+        <div class="text-content-p6">
+            <h1 class="congrats-title">Mission Accomplished!</h1>
+            <p class="subtext-p6">Across the stars, you found your way to her.</p>
+        </div>
+
+        <div class="btn-container">
+            <button id="continue-btn" class="cta-btn">💖 See Her Surprise</button>
+        </div>
+    </main>
+
+    <script src="global-nav.js"></script>
+    <script src="script-p6.js"></script>
+</body>
+
+</html>
